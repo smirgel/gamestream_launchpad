@@ -1,0 +1,41 @@
+{
+    "apps": [
+        {
+            "image-path": "desktop.png",
+            "name": "Desktop"
+        },
+        {
+            "auto-detach": true,
+            "cmd": "steam://open/bigpicture",
+            "image-path": "steam.png",
+            "name": "Steam Big Picture",
+            "prep-cmd": [
+                {
+                    "do": "",
+                    "undo": "steam://close/bigpicture"
+                }
+            ],
+            "wait-all": true
+        },
+        {
+            "auto-detach": true,
+            "cmd": "C:\\bin\\gamestream_launchpad_git\\dist\\GS Playnite 1080p.bat",
+            "elevated": false,
+            "exclude-global-prep-cmd": false,
+            "exit-timeout": 5,
+            "image-path": "C:\\Users\\magnus\\AppData\\Local\\Playnite\\Themes\\Fullscreen\\Default\\Images\\applogo.png",
+            "name": "playnite",
+            "output": "",
+            "prep-cmd": [
+                {
+                    "do": "",
+                    "elevated": false,
+                    "undo": ""
+                }
+            ],
+            "wait-all": true,
+            "working-dir": "C:\\bin\\gamestream_launchpad_git\\dist"
+        }
+    ],
+    "env": {}
+}
